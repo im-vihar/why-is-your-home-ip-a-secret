@@ -1,0 +1,1 @@
+{"description":"An explorable about what someone can actually do with your home IP address.","devDependencies":{"vite":"^8.4.4"},"name":"why-is-your-ip-a-secret","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
